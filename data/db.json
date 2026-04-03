@@ -1,0 +1,131 @@
+{
+  "menu": [
+    {
+      "id": "biriyani",
+      "name": "Biriyani",
+      "emoji": "🍛",
+      "active": true,
+      "price": 80
+    },
+    {
+      "id": "fishfry",
+      "name": "Fish Fry",
+      "emoji": "🐟",
+      "active": true,
+      "price": 50
+    },
+    {
+      "id": "chickenfry",
+      "name": "Chicken Fry",
+      "emoji": "🍗",
+      "active": false,
+      "price": 60
+    },
+    {
+      "id": "omelette",
+      "name": "Omelette",
+      "emoji": "🍳",
+      "active": true,
+      "price": 25
+    },
+    {
+      "id": "yiugyuui-1775115763755",
+      "name": "yiugyuui",
+      "emoji": "🫓",
+      "active": true,
+      "price": 50
+    },
+    {
+      "id": "dfgfdg-1775183431816",
+      "name": "dfgfdg",
+      "emoji": "🥚",
+      "active": true,
+      "price": 32
+    },
+    {
+      "id": "fgfgfgfg-1775183599092",
+      "name": "fgfgfgfg",
+      "emoji": "🫓",
+      "active": true,
+      "price": 1000
+    }
+  ],
+  "votes": {
+    "biriyani": 2,
+    "fishfry": 2,
+    "omelette": 1,
+    "yiugyuui-1775115763755": 1,
+    "dfgfdg-1775183431816": 1
+  },
+  "users": {
+    "UR3C6XW": [
+      "biriyani",
+      "fishfry"
+    ],
+    "U396RHY": [
+      "fishfry",
+      "omelette",
+      "biriyani",
+      "yiugyuui-1775115763755",
+      "dfgfdg-1775183431816"
+    ]
+  },
+  "orders": [
+    {
+      "orderId": "ORD-BAVV8D",
+      "txnId": "TXN15319947AOK",
+      "uid": "UR3C6XW",
+      "userName": "Keshav",
+      "itemId": "biriyani",
+      "itemName": "Biriyani",
+      "emoji": "🍛",
+      "price": 80,
+      "payMethod": "UPI",
+      "payDetail": "Nnfjd@oksbi",
+      "status": "paid",
+      "timestamp": "2026-04-02T07:35:19.947Z"
+    },
+    {
+      "orderId": "ORD-MOHU1G",
+      "txnId": "TXN15725218VWF",
+      "uid": "U396RHY",
+      "userName": "Nayan Keshav",
+      "itemId": "fishfry",
+      "itemName": "Fish Fry",
+      "emoji": "🐟",
+      "price": 50,
+      "payMethod": "UPI",
+      "payDetail": "bjbbhj@ikik",
+      "status": "paid",
+      "timestamp": "2026-04-02T07:42:05.218Z"
+    },
+    {
+      "orderId": "ORD-U8VF7A",
+      "txnId": "TXN83405376YPJ",
+      "uid": "U396RHY",
+      "userName": "Nayan Keshav",
+      "itemId": "biriyani",
+      "itemName": "Biriyani",
+      "emoji": "🍛",
+      "price": 80,
+      "payMethod": "UPI",
+      "payDetail": "fwef@okko",
+      "status": "paid",
+      "timestamp": "2026-04-03T02:30:05.376Z"
+    },
+    {
+      "orderId": "ORD-ROX8LY",
+      "txnId": "TXN83573399J1H",
+      "uid": "U396RHY",
+      "userName": "Nayan Keshav",
+      "itemId": "dfgfdg-1775183431816",
+      "itemName": "dfgfdg",
+      "emoji": "🥚",
+      "price": 32,
+      "payMethod": "UPI",
+      "payDetail": "bjbbhj@ikik",
+      "status": "paid",
+      "timestamp": "2026-04-03T02:32:53.399Z"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# 🍛 Canteen — Demand Tracking System
+#Canteen — Demand Tracking System
 
 A lightweight local-network app so students can pre-register interest
 in tomorrow's specials before the canteen decides how much to cook.
